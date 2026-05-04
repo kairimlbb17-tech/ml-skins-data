@@ -1,0 +1,29 @@
+{
+  "heroes": [
+    {
+      "hero": "Fanny",
+      "skins": [
+        {
+          "name": "Blade Dancer",
+          "portrait": "https://via.placeholder.com/150",
+          "logo": ""
+        },
+        {
+          "name": "Lightborn Ranger",
+          "portrait": "https://via.placeholder.com/150",
+          "logo": ""
+        }
+      ]
+    },
+    {
+      "hero": "Ling",
+      "skins": [
+        {
+          "name": "Night Shade",
+          "portrait": "https://via.placeholder.com/150",
+          "logo": ""
+        }
+      ]
+    }
+  ]
+}
